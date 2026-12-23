@@ -34,9 +34,9 @@ export default function Contact() {
         <SectionLabel>Contacto</SectionLabel>
         <div className="mt-10 grid md:grid-cols-2 gap-12">
           <div>
-            <h2 className="font-display font-bold text-2xl text-zinc-900 dark:text-zinc-100 mb-3">
+            <h3 className="font-display font-bold text-2xl text-zinc-900 dark:text-zinc-100 mb-3">
               ¿Hablamos?
-            </h2>
+            </h3>
             <p className="text-sm text-zinc-500 dark:text-zinc-400 font-light leading-relaxed mb-8">
               Si tienes un proyecto, una oportunidad o simplemente quieres conectar, escríbeme.
             </p>
@@ -54,7 +54,7 @@ export default function Contact() {
                   rel="noreferrer"
                   className="flex items-center gap-3 text-sm text-zinc-600 dark:text-zinc-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
                 >
-                  <span className="text-xs font-mono w-16 text-zinc-400 dark:text-zinc-600">{label}</span>
+                  <span className="text-xs font-mono w-16 text-zinc-500 dark:text-zinc-400">{label}</span>
                   {value}
                 </a>
               ))}
@@ -63,8 +63,9 @@ export default function Contact() {
 
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label className="text-xs font-mono text-zinc-400 dark:text-zinc-600 block mb-1.5">Nombre</label>
+              <label htmlFor="c-nombre" className="text-xs font-mono text-zinc-500 dark:text-zinc-400 block mb-1.5">Nombre</label>
               <input
+                id="c-nombre"
                 name="name"
                 value={form.name}
                 onChange={handleChange}
@@ -74,8 +75,9 @@ export default function Contact() {
               />
             </div>
             <div>
-              <label className="text-xs font-mono text-zinc-400 dark:text-zinc-600 block mb-1.5">Email</label>
+              <label htmlFor="c-email" className="text-xs font-mono text-zinc-500 dark:text-zinc-400 block mb-1.5">Email</label>
               <input
+                id="c-email"
                 name="email"
                 type="email"
                 value={form.email}
@@ -86,8 +88,9 @@ export default function Contact() {
               />
             </div>
             <div>
-              <label className="text-xs font-mono text-zinc-400 dark:text-zinc-600 block mb-1.5">Mensaje</label>
+              <label htmlFor="c-mensaje" className="text-xs font-mono text-zinc-500 dark:text-zinc-400 block mb-1.5">Mensaje</label>
               <textarea
+                id="c-mensaje"
                 name="message"
                 value={form.message}
                 onChange={handleChange}
@@ -100,7 +103,7 @@ export default function Contact() {
             <button
               type="submit"
               disabled={status === 'sending'}
-              className="w-full py-2.5 bg-blue-500 hover:bg-blue-600 disabled:bg-blue-300 text-white text-sm font-medium rounded-lg transition-colors"
+              className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-300 text-white text-sm font-medium rounded-lg transition-colors"
             >
               {status === 'sending' ? 'Enviando...' : status === 'sent' ? '¡Enviado!' : 'Enviar mensaje'}
             </button>

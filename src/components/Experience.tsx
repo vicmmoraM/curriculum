@@ -22,7 +22,7 @@ export default function Experience() {
               >
                 {/* Lado izquierdo: Periodo y Punto del Timeline */}
                 <div className="relative">
-                  <p className="text-xs font-mono font-bold tracking-widest text-zinc-400 dark:text-zinc-600 uppercase md:text-right">
+                  <p className="text-xs font-mono font-bold tracking-widest text-zinc-500 dark:text-zinc-400 uppercase md:text-right">
                     {exp.period}
                   </p>
                   {/* El "Punto" de conexión */}
@@ -37,8 +37,6 @@ export default function Experience() {
                     <span className="text-sm font-semibold text-blue-600 dark:text-blue-400">
                       {exp.company}
                     </span>
-                    <span className="w-1 h-1 rounded-full bg-zinc-300 dark:bg-zinc-700" />
-                    <span className="text-xs text-zinc-500 dark:text-zinc-500 font-medium">Full-time</span>
                   </div>
                   <p className="text-[15px] text-zinc-600 dark:text-zinc-300 font-normal leading-relaxed mb-6 max-w-2xl">
                     {exp.description}
@@ -71,10 +69,10 @@ export default function Experience() {
             {education.map((edu) => (
               <div key={edu.institution} className="flex flex-col md:flex-row md:items-center justify-between p-6 rounded-xl border border-zinc-100 dark:border-zinc-800/50 bg-white/60 dark:bg-zinc-900/30 hover:bg-blue-50/40 dark:hover:bg-blue-900/20 transition-all">
                 <div>
-                  <h4 className="text-base font-bold text-zinc-900 dark:text-zinc-100">{edu.degree}</h4>
+                  <h3 className="text-base font-bold text-zinc-900 dark:text-zinc-100">{edu.degree}</h3>
                   <p className="text-sm text-zinc-500 dark:text-zinc-400">{edu.institution}</p>
                 </div>
-                <span className="text-xs font-mono text-zinc-400 dark:text-zinc-600 mt-2 md:mt-0">
+                <span className="text-xs font-mono text-zinc-500 dark:text-zinc-400 mt-2 md:mt-0">
                   {edu.period}
                 </span>
               </div>

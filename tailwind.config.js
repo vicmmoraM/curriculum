@@ -5,9 +5,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['DM Sans', 'sans-serif'],
+        sans: ['DM Sans Variable', 'sans-serif'],
         mono: ['DM Mono', 'monospace'],
-        display: ['Sora', 'sans-serif'],
+        display: ['Sora Variable', 'sans-serif'],
       },
       colors: {
         accent: {

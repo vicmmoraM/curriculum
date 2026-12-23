@@ -44,7 +44,7 @@ const skillIcons: Record<string, React.ReactNode> = {
   'MySQL': <SiMysql className="text-[#4479A1]" />,
   'MariaDB': <SiMariadb className="text-[#003545]" />,
   'Pandas': <SiPandas className="text-[#150458]" />,
-  'Numpy': <SiNumpy className="text-[#013243]" />,
+  'NumPy': <SiNumpy className="text-[#013243]" />,
   // Tooling
   'Git': <SiGit className="text-[#F05032]" />,
   'GitHub': <SiGithub />,
@@ -106,7 +106,7 @@ export default function Skills() {
 
         {/* Arquitecturas con diseño más limpio */}
         <div className="mt-8 bg-zinc-50/50 dark:bg-zinc-950/30 rounded-2xl p-6 border border-zinc-100 dark:border-zinc-800/50 backdrop-blur-md">
-          <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-400 dark:text-zinc-600 mb-6">
+          <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-400 mb-6">
             Arquitecturas & Patrones
           </p>
           <div className="flex flex-wrap gap-3">

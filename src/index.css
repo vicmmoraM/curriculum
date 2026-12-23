@@ -9,6 +9,28 @@
   body {
     @apply bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-300;
   }
+  h1 {
+    @apply font-display;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-blue-600 dark:outline-indigo-400;
+  }
+  section[id] {
+    scroll-margin-top: 3.5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
   ::selection {
     @apply bg-blue-100 dark:bg-blue-900;
   }

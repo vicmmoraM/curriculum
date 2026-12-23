@@ -16,12 +16,12 @@ export const experience = [
     company: 'Corporación Farmaceutica Farmcorp FC',
     role: 'Junior Software Developer',
     period: 'Feb 2026 — Presente',
-    description: 'Desarrolo de aplicaciones web internas para gestión de inventarios y análisis de ventas. Implementación de soluciones basadas en React, Node.js y SQL Server. Colaboración en equipos multidisciplinarios para mejorar procesos empresariales.',
+    description: 'Desarrollo de aplicaciones web internas para gestión de inventarios y análisis de ventas. Implementación de soluciones basadas en React, Node.js y SQL Server. Colaboración en equipos multidisciplinarios para mejorar procesos empresariales.',
     tags: ['React', 'TypeScript', 'Node.js', 'Django', 'SQL Server', 'Git', 'Docker'],
   },
   {
     company: 'DIGMAT fuerzas armadas del Ecuador',
-    role: 'Pasante de Desarrollo de MML',
+    role: 'Pasante de Desarrollo de ML',
     period:'Ene 2026 — Feb 2026',
     description: 'Participación en el desarrollo del sistema ERAGUG, un sistema de identificación de amenazas basado en Machine Learning. Implementación de modelos de clasificación utilizando Python y bibliotecas como scikit-learn. Colaboración con el equipo de seguridad para integrar el sistema en flujos de trabajo existentes.',
     tags: ['Python', 'Git'],
@@ -32,7 +32,7 @@ export const experience = [
     period: 'Ago 2023 — Oct 2023',
     description:
       'Apoyo en digitalización y gestión de documentos técnicos. Soporte técnico y mantenimiento de equipos. Participación en flujos de trabajo empresariales.',
-    tags: ['Soporte técnico', 'Documentación', 'mysql'],
+    tags: ['Soporte técnico', 'Documentación', 'MySQL'],
   },
 ]
 
@@ -60,6 +60,15 @@ export const architectures = ['Domain-Driven Design (DDD)', 'Role-Based Access C
 
 export const projects = [
   {
+    name: 'Finanzas',
+    repo: 'Repositorio privado',
+    description:
+      'App de finanzas personales: ingresos, gastos, cuentas y tarjetas, deudas en cuotas, metas de ahorro y presupuesto 50/30/20 por ciclo de cobro. Adaptada a celular.',
+    lang: 'TypeScript · React · Node.js · SQL Server',
+    langColor: '#3178C6',
+    featured: true,
+  },
+  {
     name: 'BlackJack Project',
     repo: 'vicmmoraM/BlackJackProject',
     description:
@@ -71,9 +80,10 @@ export const projects = [
   {
     name: 'ProjectCV2P',
     repo: 'vicmmoraM/ProjectCV2P',
-    description: 'Procesamiento de imágenes y visión por computadora aplicada.',
-    lang: 'Tcl',
-    langColor: '#e4cc98',
+    description:
+      'Gráfica 3D de la traza entre un cilindro y un plano, con su longitud calculada por sumas de Riemann. Proyecto en equipo.',
+    lang: 'Python',
+    langColor: '#3776AB',
     url: 'https://github.com/vicmmoraM/ProjectCV2P',
   },
   {

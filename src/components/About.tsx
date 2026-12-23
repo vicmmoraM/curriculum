@@ -22,7 +22,7 @@ export default function About() {
               { label: 'LinkedIn', value: 'victor-morales-vasquez', href: personal.linkedin },
             ].map(({ label, value, href }) => (
               <div key={label} className="flex items-start gap-4">
-                <span className="text-xs font-mono text-zinc-400 dark:text-zinc-600 w-20 pt-0.5 shrink-0">{label}</span>
+                <span className="text-xs font-mono text-zinc-500 dark:text-zinc-400 w-20 pt-0.5 shrink-0">{label}</span>
                 {href ? (
                   <a
                     href={href}
@@ -46,9 +46,9 @@ export default function About() {
 
 export function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex items-center gap-3">
-      <span className="text-xs font-mono tracking-widest uppercase text-zinc-400 dark:text-zinc-600">{children}</span>
-      <div className="flex-1 h-px bg-zinc-100 dark:bg-zinc-800" />
+    <div className="flex items-center gap-4">
+      <h2 className="font-display font-bold text-2xl tracking-tight text-zinc-900 dark:text-zinc-100">{children}</h2>
+      <div className="flex-1 h-px bg-zinc-200 dark:bg-zinc-800" />
     </div>
   )
 }

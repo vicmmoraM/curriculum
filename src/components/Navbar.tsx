@@ -18,6 +18,7 @@ export default function Navbar() {
 
   return (
     <header
+      data-html2canvas-ignore="true"
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
         ? 'bg-white/90 dark:bg-zinc-950/90 backdrop-blur border-b border-zinc-100 dark:border-zinc-800'
         : 'bg-transparent'
@@ -45,7 +46,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <button
             onClick={toggle}
-            aria-label="Toggle theme"
+            aria-label={dark ? 'Activar tema claro' : 'Activar tema oscuro'}
             className="w-8 h-8 rounded-lg flex items-center justify-center text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-all"
           >
             {dark ? (
@@ -59,7 +60,8 @@ export default function Navbar() {
           <button
             className="md:hidden w-8 h-8 flex items-center justify-center text-zinc-500"
             onClick={() => setMenuOpen(o => !o)}
-            aria-label="Menu"
+            aria-label="Menú"
+            aria-expanded={menuOpen}
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
               {menuOpen
